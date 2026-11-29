@@ -52,3 +52,9 @@ The app uses labeled controls, explanatory help text, readable headings, and sho
 ## AI tools used
 - Google Gemini API: generates context-aware air-quality recommendations using the user-provided lifestyle context.
 - Streamlit: web interface and deployment platform.
+
+## 🌐 Live Demo
+
+Try Winter AirWise here:
+
+👉 [Launch Winter AirWise](https://winter-airwise-gokul.streamlit.app/)
