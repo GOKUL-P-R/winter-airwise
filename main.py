@@ -86,6 +86,44 @@ st.markdown("""
     color: #71849a;
     font-size: 0.85rem;
 }
+
+/* Fix text visibility on dashboard cards */
+.dashboard-card,
+.dashboard-card * {
+    color: #173557 !important;
+}
+
+/* Hero banner text */
+.hero,
+.hero * {
+    color: #102b4e !important;
+}
+
+/* Dashboard headings */
+.section-title {
+    color: #173557 !important;
+}
+
+/* General text inside dashboard */
+[data-testid="stMain"] .stMarkdown p {
+    color: #334b65;
+}
+
+/* Input labels and select boxes */
+[data-testid="stWidgetLabel"] {
+    color: #173557 !important;
+}
+
+/* Chat input text */
+[data-testid="stChatInput"] textarea {
+    color: #173557 !important;
+}
+
+/* Chat messages */
+[data-testid="stChatMessage"] {
+    color: #173557 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
